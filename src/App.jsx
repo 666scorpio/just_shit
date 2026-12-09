@@ -153,7 +153,7 @@ function InviteApp() {
         <div className="top-note"><span>made with a whole lot of</span> <b>♡</b></div>
         <div className="heart-orbit" aria-hidden="true"><span className="orbit-heart heart-a">♥</span><span className="orbit-heart heart-b">♥</span><span className="orbit-heart heart-c">♥</span><div className="main-heart">♥</div></div>
         <p className="eyebrow">a tiny question for you</p>
-        <h1 id="dateTitle">Would you go on<br /><em>a date with me babygirl? atdiri no an7wik azbi (aslan zbi la dart lik no)</em></h1>
+        <h1 id="dateTitle">Would you go on<br /><em>a date with me babygirl?</em></h1>
         <p className="subcopy">I promise good conversation, lots of laughs,<br />and maybe your favourite dessert.</p>
         <div className="button-zone" id="buttonZone" ref={zoneRef}>
           <button className="yes-button" onClick={sayYes}>Yes, absolutely! <span>♡</span></button>
