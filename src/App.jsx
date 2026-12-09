@@ -220,7 +220,7 @@ function InviteApp() {
       {screen === 'done' && <section className="flow-card final-plan" aria-labelledby="planTitle" aria-live="polite">
         <div className="celebration-hearts" aria-hidden="true">♥ ♡ ♥</div>
         <p className="eyebrow">it’s a date!</p>
-        <h1 id="planTitle">a77777 <em>knbghik.</em></h1>
+        <h1 id="planTitle">a7777 <em>knbghik.</em></h1>
         <div className="plan-summary">
           <div><span>THE DATE</span><strong>{activity}</strong></div>
           <div><span>THE DAY</span><strong>{prettyDate(selectedDate)}</strong></div>
