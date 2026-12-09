@@ -54,7 +54,7 @@ function InviteApp() {
   const [activity, setActivity] = useState('');
   const [selectedDate, setSelectedDate] = useState('');
   const [customDayOpen, setCustomDayOpen] = useState(false);
-  const [personalNote, setPersonalNote] = useState('I really enjoy spending time with you, and I’d love to get to know you even better.');
+  const [personalNote, setPersonalNote] = useState('ktbi chi haja abb.');
   const [suggestedDays] = useState(getSuggestedDays);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submissionError, setSubmissionError] = useState('');
@@ -97,10 +97,7 @@ function InviteApp() {
   }
 
   const escapeLines = [
-    'Nice try, but it is feeling extra shy!',
-    'It seems to have somewhere else to be…',
-    'That answer is playing hard to get.',
-    'Maybe it just needs a little encouragement!',
+    'makaynach la azbi hhhhh'
   ];
 
   function acceptBouquet() {
@@ -146,7 +143,7 @@ function InviteApp() {
         <div className="top-note"><span>something small, just for you</span> <b>♡</b></div>
         <div className="bouquet-art"><Bouquet /></div>
         <p className="eyebrow">a little bouquet of lilies</p>
-        <h1 id="bouquetTitle">For you, <em>with love.</em></h1>
+        <h1 id="bouquetTitle">For you a hafsa, <em>with love.</em></h1>
         <p className="subcopy">A few lilies to make you smile.<br />Will you accept them?</p>
         <button className="yes-button accept-button" onClick={acceptBouquet}>I’d love to <span>♡</span></button>
         <p className="tiny-note">tap to unwrap your surprise</p>
@@ -156,7 +153,7 @@ function InviteApp() {
         <div className="top-note"><span>made with a whole lot of</span> <b>♡</b></div>
         <div className="heart-orbit" aria-hidden="true"><span className="orbit-heart heart-a">♥</span><span className="orbit-heart heart-b">♥</span><span className="orbit-heart heart-c">♥</span><div className="main-heart">♥</div></div>
         <p className="eyebrow">a tiny question for you</p>
-        <h1 id="dateTitle">Would you go on<br /><em>a date with me?</em></h1>
+        <h1 id="dateTitle">Would you go on<br /><em>a date with me babygirl? atdiri no an7wik azbi (aslan zbi la dart lik no)</em></h1>
         <p className="subcopy">I promise good conversation, lots of laughs,<br />and maybe your favourite dessert.</p>
         <div className="button-zone" id="buttonZone" ref={zoneRef}>
           <button className="yes-button" onClick={sayYes}>Yes, absolutely! <span>♡</span></button>
@@ -223,7 +220,7 @@ function InviteApp() {
       {screen === 'done' && <section className="flow-card final-plan" aria-labelledby="planTitle" aria-live="polite">
         <div className="celebration-hearts" aria-hidden="true">♥ ♡ ♥</div>
         <p className="eyebrow">it’s a date!</p>
-        <h1 id="planTitle">Our little <em>plan.</em></h1>
+        <h1 id="planTitle">i love ur <em>smile.</em></h1>
         <div className="plan-summary">
           <div><span>THE DATE</span><strong>{activity}</strong></div>
           <div><span>THE DAY</span><strong>{prettyDate(selectedDate)}</strong></div>
